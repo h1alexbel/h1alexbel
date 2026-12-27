@@ -1,21 +1,21 @@
 I'm Aliaksei, an R&D and backend software engineer. Currently working on static
 analysis at [Svace](https://svacetech.com/).
 
-In open source I focus on the [EOLANG](https://github.com/objectionary/eo) ecosystem:
+In open source, I focus on the [EOLANG](https://eolang.org) ecosystem:
 
 - [lints](https://github.com/objectionary/lints) — static style checkers for EO
   programs
 - [sodg-maven-plugin](https://github.com/objectionary/sodg-maven-plugin) -
   Maven plugin generating SODG graphs from XMIR
 
-Besides that, I create and maintain my own projects, most interesting of them:
+I also build and maintain a few projects of my own:
 
 - [fakehub](https://github.com/h1alexbel/fakehub) - GitHub stub for
   mocking GitHub in tests
 - [ghminer](https://github.com/h1alexbel/ghminer) - Command-line GitHub
   repository miner
 - [eo-kafka](https://github.com/eo-cqrs/eo-kafka) - Kafka producers and
-  consumers in EO style
+  consumers in Elegant Objects style
 
 Since 2024, I sit on the jury of the annual [KaiCode](https://www.kaicode.org/)
 open source festival.
